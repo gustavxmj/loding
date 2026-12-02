@@ -1,0 +1,301 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="[wB8`9)7#)x(aQ3z8kiR" x="301" y="20"><statement name="HANDLER"><block type="device_show_leds" id="`MN{u|z!Y;MHrbI#2Guy"><field name="LEDS">`
+        # . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="(!iO/#-?urjxJ*|R2qKQ"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="v3E8x]JF(N;(2ygR}y5r"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="q)TWtqT8p~sV-zV0H|9R"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="JbG~Y}gwrurUbi[4ZB4/"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="(O7.]U$o;lwMHwTOnU/7"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # # . . .
+        `</field><next><block type="device_show_leds" id="H{?S/y*:MnCn3N0yh6I3"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # # # . .
+        `</field><next><block type="device_show_leds" id=";_4US5%Nz5hO+Jtti@Rd"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # # # # .
+        `</field><next><block type="device_show_leds" id="a2mvHHEfVM,`:nvEQAT]"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="WbDGERq7Y#(vYTgc_WZR"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="QEMT+6,q#Fj}E]evS;t("><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="^/[QWjNUtdKlx{hLcpk@"><field name="LEDS">`
+        # . . . . 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="*l]-)*/X!jGTM|#_u}xj"><field name="LEDS">`
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="i}3Pa;@0{wG]QMiZj]G#"><field name="LEDS">`
+        # . . # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="nMa5WUJ!WXl~]EmK~p/z"><field name="LEDS">`
+        # . # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="[.s/qh[+rh0GFgLT2$W`"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="raDS@4wA;C,pJoCn_/Db"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="#YgYY`Ad.y9E,e|GB1=q"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="rCTX.a-4@UG^Gm+_puwN"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # . . # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="K4BZyD2DSpV[Xq@}zKC}"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # . . # 
+        # # # . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="Oo([U89q${-KVA~MgwkJ"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # . . # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="$JzC_lS@UM0bkI.~2s=6"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # . # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="_IAOiARbaD+[2jC@a/*`"><field name="LEDS">`
+        # # # # # 
+        # # . # # 
+        # # . # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="!}@[9.7t6D!bns}u,AKr"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # . # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="Lk_?gziqdHa;CHMtnNgW"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="Ub6K1uZneKf75h-f@M%I"><field name="LEDS">`
+        . # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="89|dCCT~KG{K.-VHm~q|"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id=",^hwyzhXOmcf9bvC0_5u"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="38`1[qpVK0O^JV.|YlAa"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="?vP=8g0(fg%JgFjA+-~("><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # #
+        `</field><next><block type="device_show_leds" id="2=JgP*fGt%emt|i?tEWR"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . . # # #
+        `</field><next><block type="device_show_leds" id="5m[#$DcuR_qPbx-kGfjt"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . . . # #
+        `</field><next><block type="device_show_leds" id="a^W|:8dRr(9jl-u9$hTL"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . . . . #
+        `</field><next><block type="device_show_leds" id="0FKBHxGi1E_keFv2-W1C"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id=".1TtmvEMBHz_w/TM1wVS"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # # 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="3Er[p^2qU)Zs%#k~E,r!"><field name="LEDS">`
+        . # # # # 
+        . # # # # 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="wM:%D*kEuE`GB;?Ub$bE"><field name="LEDS">`
+        . # # # # 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="5VvhF=^B0Ec4c0TxI.n;"><field name="LEDS">`
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="/%O-HO^$s5z[YY0Bj3/B"><field name="LEDS">`
+        . # # . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="wQBhauHEIWWL+D]3Q#G@"><field name="LEDS">`
+        . # . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="H4zMZ6VY%ggQs$DXNV6b"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="^^duuC|htXbEaeV0;X$4"><field name="LEDS">`
+        . . . . . 
+        . . # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="mxP?B(![oh:2;_ZfQweC"><field name="LEDS">`
+        . . . . . 
+        . . # # . 
+        . . # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="y;u/VH.%J9|(EtkD8BHs"><field name="LEDS">`
+        . . . . . 
+        . . # # . 
+        . . # # . 
+        . . # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id=",Kop%:#fD(0d,PR1cyj("><field name="LEDS">`
+        . . . . . 
+        . . # # . 
+        . . # # . 
+        . . . # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="rn?W;Irk(q)[Z0Nzy;5Q"><field name="LEDS">`
+        . . . . . 
+        . . # # . 
+        . . # # . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="ufa4/JW;1|0#c7#VES(|"><field name="LEDS">`
+        . . . . . 
+        . . # # . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="t%=,W|OrV8aJh7-Ezrg5"><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="gho#=K4X{B2]!BfcC0n-"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id=";Fc4DLhpkOert^VMl-5u"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
